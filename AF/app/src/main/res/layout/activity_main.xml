@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Título -->
+    <TextView
+        android:text="Guia de Locais Próximos"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Latitude -->
+    <TextView
+        android:id="@+id/txtLat"
+        android:text="Latitude:"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Longitude -->
+    <TextView
+        android:id="@+id/txtLon"
+        android:text="Longitude:"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Categoria -->
+    <Spinner
+        android:id="@+id/spinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Botão buscar API -->
+    <Button
+        android:id="@+id/btnBuscar"
+        android:text="Buscar locais próximos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Botão ver salvos -->
+    <Button
+        android:id="@+id/btnSalvos"
+        android:text="Ver locais salvos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Lista de resultados da API -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+</LinearLayout>
