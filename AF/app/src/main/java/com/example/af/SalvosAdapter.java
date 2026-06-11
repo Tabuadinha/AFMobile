@@ -46,7 +46,7 @@ public class SalvosAdapter extends RecyclerView.Adapter<SalvosAdapter.Holder> {
     @Override
     public Holder onCreateViewHolder(android.view.ViewGroup parent, int viewType) {
 
-        // Infla (cria) o layout de cada item da lista
+        // cria o layout de cada item da lista
         android.view.View view =
                 android.view.LayoutInflater.from(parent.getContext())
                         .inflate(android.R.layout.simple_list_item_1, parent, false);
@@ -67,9 +67,7 @@ public class SalvosAdapter extends RecyclerView.Adapter<SalvosAdapter.Holder> {
                         "Obs: " + l.observacao
         );
 
-        // =====================================================
-        // CLIQUE CURTO → EDITAR LOCAL
-        // =====================================================
+        // CLIQUE CURTO EDITAR LOCAL
         h.itemView.setOnClickListener(v -> {
 
             // Campo de texto para editar observação
@@ -102,9 +100,8 @@ public class SalvosAdapter extends RecyclerView.Adapter<SalvosAdapter.Holder> {
                     .show();
         });
 
-        // =====================================================
-        // CLIQUE LONGO → EXCLUIR LOCAL
-        // =====================================================
+        // CLIQUE LONGO EXCLUIR LOCAL
+
         h.itemView.setOnLongClickListener(v -> {
 
             // Remove o documento do Firebase usando ID
